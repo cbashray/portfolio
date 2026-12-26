@@ -1,120 +1,126 @@
-# About Me
-🚀 CB Ashray
+<div align="center">
 
-Aspiring Software Developer | Frontend & Cloud Enthusiast
+<img src="assets/images/my-avatar.png" width="110" alt="CB Ashray" />
 
+# `> CB_ASHRAY.exe`
 
-👨‍💻 About Me
+### ⟨ Software Developer · Frontend & Cloud · Mobile ⟩
 
-I am a second-year Engineering student at Methodist College of Engineering and Technology, focused on building scalable, user-centric digital solutions.
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=02569B)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 
-My core interests lie in:
+```text
+┌──────────────────────────────────────────────────────────┐
+│  STATUS   ▸ ONLINE      BUILD ▸ ZERO-DEPENDENCY STATIC    │
+│  STACK    ▸ HTML·CSS·JS  DEPLOY ▸ GITHUB PAGES (ACTIONS)  │
+└──────────────────────────────────────────────────────────┘
+```
 
-Frontend Engineering
+</div>
 
-UI/UX Design Systems
+---
 
-Cloud Computing Fundamentals
+## ⚡ 01 // SYSTEM OVERVIEW
 
-Modern Web Architectures
+Personal portfolio built as a **single-page static site** — no framework, no bundler, no `node_modules`. Pure HTML5, CSS3 and vanilla JavaScript, served straight from the repo.
 
-I prioritize clean architecture, responsive design, and maintainable code. I actively build projects to sharpen practical engineering skills and stay aligned with evolving industry standards.
+| Module | Description |
+|---|---|
+| **About** | Bio, services and highlights |
+| **Resume** | Education timeline & skills |
+| **Projects** | Filterable project grid (`data-filter-item` / `data-category`) |
+| **Contact** | Direct links: email, phone, socials |
 
+---
 
+## 🧬 02 // ARCHITECTURE
 
-🛠 Tech Stack
+```mermaid
+flowchart LR
+    U[Browser] --> H[index.html]
+    H --> C[assets/css/style.css]
+    H --> J[assets/js/script.js]
+    H --> I[assets/images/*]
+    H --> X["Ionicons + Google Fonts (CDN)"]
+    G[GitHub Actions] -->|deploy| P[GitHub Pages]
+```
 
-💻 Languages
+```text
+portfolio/
+├── index.html            # single-page markup, all sections
+├── assets/
+│   ├── css/style.css     # layout, responsive grid, theming
+│   ├── js/script.js      # nav switching, project filtering, UI toggles
+│   └── images/           # avatars, icons, project thumbnails
+└── .github/workflows/    # static deploy pipelines
+```
 
-Python
+**Engineering notes**
 
-Java
+- 🧩 **Zero runtime dependencies** — only CDN-loaded Ionicons and the Poppins font.
+- 📐 **Responsive grid** — 1 → 2 → 3 column project layout via media queries.
+- 🖼️ **Uniform thumbnails** — 1:1 crops with `object-fit: cover`; `loading="lazy"` on images.
+- 🗂️ **Client-side filtering** — projects tagged with `data-category`, filtered in JS without reloads.
+- 🔁 **Cache busting** — stylesheet versioned with a query string (`style.css?v=…`).
 
-C
+---
 
-JavaScript
+## 🛰️ 03 // DEPLOYED PROJECTS
 
+| Project | Stack | Category | Link |
+|---|---|---|---|
+| 🎮 **Floppy Bird** | HTML · CSS · JS | Web Development | [Play ↗](https://cbashray.github.io/Floppy/) |
+| 🛡️ **AI Life Guardian** | Web · AI | Web Development | [Live ↗](https://ai.ashray.me/) |
+| 🏋️ **ArcRep** | Flutter · Dart · Riverpod · Supabase | Flutter Fitness App | [Releases ↗](https://github.com/cbashray/ArcRep/releases) |
 
-🌐 Web Technologies
+> **ArcRep** — offline-first gym & performance tracker: live workout logger with auto-calculated 1RM, exercise demo library, macro & hydration tracking, leaderboards, and an AI coach.
 
-HTML5
+---
 
-CSS3
+## 🛠️ 04 // TECH MATRIX
 
-Responsive Design
+```yaml
+languages:   [Python, Java, C, JavaScript, Dart]
+frontend:    [HTML5, CSS3, Responsive Design, DOM APIs]
+mobile:      [Flutter, Riverpod, go_router]
+cloud:       [Cloud Computing Fundamentals, GitHub Pages, GitHub Actions]
+focus:       [UI/UX Engineering, Frontend Performance, Clean Architecture]
+```
 
-Modern Frontend Practices
+---
 
+## 🚀 05 // RUN LOCALLY
 
-☁️ Areas of Focus
+```bash
+git clone https://github.com/cbashray/portfolio.git
+cd portfolio
+python3 -m http.server 8000   # or just open index.html
+# → http://localhost:8000
+```
 
-Cloud Computing
+---
 
-Frontend Performance Optimization
+## 🎓 06 // OPERATOR PROFILE
 
-UI/UX Engineering
+**CB Ashray** — B.E. student, Methodist College of Engineering and Technology *(Aug 2024 – Present)*.
+Focused on frontend engineering, cloud fundamentals and shipping real projects.
 
-Project-Based Learning
+**Roadmap**
 
+- [ ] Strengthen Data Structures & Algorithms
+- [ ] Deepen Cloud Computing expertise
+- [ ] Ship production-grade web & mobile apps
+- [ ] Contribute to open source
 
+---
 
-📌 What I Do
+<div align="center">
 
-Design clean, modern, responsive interfaces
+`[ CONNECT ]` &nbsp; [✉ Email](mailto:cbashray@gmail.com) · [𝕏](https://x.com/cbashray) · [Instagram](https://www.instagram.com/cbashray)
 
-Develop full frontend workflows
+<sub>◢◤ built with plain HTML, CSS & JS — no frameworks harmed ◢◤</sub>
 
-Build academic and self-initiated engineering projects
-
-Continuously experiment with tools and frameworks
-
-
-
-🎓 Education
-
-Bachelor of Engineering
-Methodist College of Engineering and Technology
-📅 August 2024 – Present
-
-Focus Areas:
-
-Cloud Computing
-
-Web Development
-
-Frontend Technologies
-
-Practical Engineering Projects
-
-
-
-🧠 Featured Project
-
-
-🎮 Floppy Bird (Web-Based Game)
-
-A browser-based implementation of the classic Flappy Bird game built using frontend technologies.
-
-Key Highlights:
-
-Interactive gameplay logic
-
-Responsive design
-
-DOM manipulation
-
-Performance-focused scripting
-
-More projects coming soon.
-
-
-
-📈 Current Goals
-
-Strengthen Data Structures & Algorithms
-
-Deepen Cloud Computing expertise
-
-Build production-grade web applications
-
-Contribute to open-source projects
+</div>
